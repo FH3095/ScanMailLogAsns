@@ -1180,9 +1180,7 @@
 114.71.83.0/24	auth silent-discard
 114.71.84.0/22	auth silent-discard
 114.71.128.0/20	auth silent-discard
-114.71.144.0/22	auth silent-discard
-114.71.148.0/24	auth silent-discard
-114.71.150.0/24	auth silent-discard
+114.71.144.0/21	auth silent-discard
 114.71.152.0/24	auth silent-discard
 114.71.154.0/24	auth silent-discard
 114.71.236.0/23	auth silent-discard
@@ -1714,7 +1712,7 @@
 43.247.188.0/22	auth silent-discard
 43.247.248.0/22	auth silent-discard
 43.248.48.0/22	auth silent-discard
-43.248.232.0/23	auth silent-discard
+43.248.232.0/22	auth silent-discard
 43.254.24.0/24	auth silent-discard
 43.254.116.0/22	auth silent-discard
 43.254.140.0/23	auth silent-discard
@@ -1987,6 +1985,7 @@
 122.200.104.0/22	auth silent-discard
 122.200.120.0/22	auth silent-discard
 122.200.124.0/24	auth silent-discard
+123.49.195.0/24	auth silent-discard
 123.59.0.0/16	auth silent-discard
 123.103.2.0/23	auth silent-discard
 123.103.4.0/22	auth silent-discard
