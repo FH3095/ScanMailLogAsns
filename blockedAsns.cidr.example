@@ -2223,6 +2223,7 @@
 218.244.56.0/23	auth silent-discard
 218.244.58.0/24	auth silent-discard
 218.244.224.0/19	auth silent-discard
+218.245.0.0/21	auth silent-discard
 218.245.64.0/19	auth silent-discard
 218.247.0.0/19	auth silent-discard
 218.247.128.0/17	auth silent-discard
@@ -2563,6 +2564,7 @@
 
 # ASN 9829
 # BSNL-NIB Bharat Sanchar Nigam Ltd
+2.20.104.0/22	auth silent-discard
 23.34.252.0/22	auth silent-discard
 23.47.126.0/24	auth silent-discard
 23.48.225.0/24	auth silent-discard
@@ -2574,7 +2576,7 @@
 59.90.128.0/20	auth silent-discard
 59.90.144.0/21	auth silent-discard
 59.90.152.0/22	auth silent-discard
-59.90.157.0/24	auth silent-discard
+59.90.156.0/23	auth silent-discard
 59.90.158.0/24	auth silent-discard
 59.90.160.0/19	auth silent-discard
 59.90.192.0/18	auth silent-discard
@@ -3164,7 +3166,6 @@
 82.208.64.0/18	auth silent-discard
 83.136.112.0/21	auth silent-discard
 83.171.64.0/18	auth silent-discard
-83.217.10.0/24	auth silent-discard
 83.217.20.0/22	auth silent-discard
 83.219.0.0/19	auth silent-discard
 83.239.0.0/16	auth silent-discard
@@ -3637,7 +3638,6 @@
 185.27.148.0/22	auth silent-discard
 185.99.141.0/24	auth silent-discard
 185.106.104.0/23	auth silent-discard
-185.134.120.0/24	auth silent-discard
 185.140.148.0/22	auth silent-discard
 185.148.81.0/24	auth silent-discard
 185.148.82.0/24	auth silent-discard
